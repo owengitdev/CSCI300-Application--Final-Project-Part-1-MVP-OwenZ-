@@ -1,0 +1,25 @@
+{
+    "name": "music-api",
+  "version": "1.0.0",
+  "description": "A REST API for managing music data",
+  "main": "server.js",
+    "scripts": {
+    "start": "node server.js",
+    "setup": "node database/setup.js",
+    "seed": "node database/seed.js"
+  },
+  "keywords": [
+    "music",
+    "api",
+    "rest"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
